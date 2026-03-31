@@ -17,9 +17,26 @@
   </ItemGroup>
 
   <ItemGroup>
+    <!-- O(n²) comparison-based -->
     <ProjectReference Include="..\BubbleSort\BubbleSort.csproj" />
     <ProjectReference Include="..\SelectionSort\SelectionSort.csproj" />
     <ProjectReference Include="..\InsertionSort\InsertionSort.csproj" />
+    <!-- Divide-and-conquer / hybrid -->
+    <ProjectReference Include="..\MergeSort\MergeSort.csproj" />
+    <ProjectReference Include="..\QuickSort\QuickSort.csproj" />
+    <ProjectReference Include="..\TimSort\TimSort.csproj" />
+    <ProjectReference Include="..\Introsort\Introsort.csproj" />
+    <!-- Other comparison-based -->
+    <ProjectReference Include="..\HeapSort\HeapSort.csproj" />
+    <ProjectReference Include="..\ShellSort\ShellSort.csproj" />
+    <ProjectReference Include="..\CocktailShakerSort\CocktailShakerSort.csproj" />
+    <ProjectReference Include="..\CombSort\CombSort.csproj" />
+    <ProjectReference Include="..\CycleSort\CycleSort.csproj" />
+    <ProjectReference Include="..\TreeSort\TreeSort.csproj" />
+    <!-- Non-comparison -->
+    <ProjectReference Include="..\CountingSort\CountingSort.csproj" />
+    <ProjectReference Include="..\RadixSort\RadixSort.csproj" />
+    <ProjectReference Include="..\BucketSort\BucketSort.csproj" />
   </ItemGroup>
 
 </Project>
